@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Material-Check
 Predictive inspection platform for mechanical workshops. Spring Boot 3 (Java 17) + HTML/CSS/JS. Orange and black theme.
 
@@ -25,3 +26,6 @@ Without a key the "Ask AI Advisor" button shows the rule-engine verdict.
 ## Notes
 - Suppliers use OpenStreetMap (Leaflet, Overpass, Nominatim): free, no key, needs internet. Coverage varies by area.
 - Data is shared across all logged-in users of the shop. Per-user data isolation is the next step.
+=======
+# Mat-Check
+>>>>>>> 75bb811e5d9e7fed5f1abeef3d9f8eedbd790798
