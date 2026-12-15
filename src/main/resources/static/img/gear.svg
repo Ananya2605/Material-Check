@@ -1,0 +1,2 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 140"><rect width="200" height="140" fill="#161616"/>
+<g transform="translate(100 70)"><circle r="42" fill="none" stroke="#ff6a00" stroke-width="16" stroke-dasharray="11.3 11.3"/><circle r="34" fill="#2a2a2a" stroke="#ff6a00" stroke-width="3"/><circle r="12" fill="#161616" stroke="#ff6a00" stroke-width="3"/><g stroke="#ff6a00" stroke-width="3"><path d="M0-12V-34M0 12V34M-12 0H-34M12 0H34"/></g></g></svg>

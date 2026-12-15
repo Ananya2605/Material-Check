@@ -1,0 +1,23 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mat-Check | Inspect</title><link rel="stylesheet" href="css/style.css"><link rel="icon" href="img/gear.svg"></head><body>
+<header><div class="nav"><a class="logo" href="index.html">MATERIAL<span>-CHECK</span></a>
+<nav><a class="link " href="index.html">Dashboard</a><a class="link " href="records.html">Records</a><a class="link" href="suppliers.html">Nearby Suppliers</a><span id="user"></span></nav></div></header><main>
+<div class="panel"><div class="formhead"><img id="partImg" alt="part"><div><h2 id="title" style="border:0;padding:0"></h2>
+<p id="info" style="color:var(--mut)"></p></div></div>
+<form id="f">
+<label>Part name / label<input name="partName" required placeholder="e.g. Lathe-2 main shaft"></label>
+<label>Material grade<input name="materialGrade" placeholder="e.g. EN8, EN24, 20MnCr5"></label>
+<label>Quantity<input type="number" name="quantity" min="1" required></label>
+<label>Unit cost (₹)<input type="number" step="0.01" name="unitCost" placeholder="Replacement cost"></label>
+<label>Hardness (HRC)<input type="number" step="0.1" name="hardnessHrc"></label>
+<label>Wear <span id="wv" style="color:var(--o)"></span><input type="range" name="wearPercent" min="0" max="100"></label>
+<label>Corrosion<select name="corrosion"><option>None</option><option>Light</option><option>Moderate</option><option>Severe</option></select></label>
+<label>Operating hours<input type="number" name="operatingHours" min="0"></label>
+<label>Last inspection<input type="date" name="lastInspection"></label>
+<label class="chk full"><input type="checkbox" name="crackDetected"> Crack detected</label>
+<label class="full">Notes<textarea name="notes" rows="3"></textarea></label>
+<div class="full"><button class="btn" type="submit">Submit &amp; get recommendation</button> <a class="btn alt" href="index.html">Back</a></div>
+</form></div>
+<div id="result" class="panel result hidden"></div>
+</main><footer>Material-Check &copy; 2026 - Predictive inspection for mechanical workshops</footer><script src="js/app.js"></script>
+<script>initForm()</script></body></html>
